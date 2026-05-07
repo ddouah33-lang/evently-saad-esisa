@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evently</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-calendar-days"></i>
+            Evently
+        </div>
+
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#events">Événements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="darkBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <h1>Bienvenue sur Evently</h1>
+            <p>
+                Plateforme moderne de gestion et d'inscription
+                aux événements.
+            </p>
+
+            <button>
+                Découvrir les événements
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop" alt="event">
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS -->
+
+    <section class="events-section" id="events">
+
+        <h2 class="title">Événements populaires</h2>
+
+        <div class="events">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="content">
+                    <h3>Conférence IA</h3>
+
+                    <p>
+                        Découvrez les nouvelles technologies de
+                        l'intelligence artificielle.
+                    </p>
+
+                    <div class="info">
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            ESISA Fès
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-calendar"></i>
+                            15 Mai 2026
+                        </span>
+                    </div>
+
+                    <button>S'inscrire</button>
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="content">
+                    <h3>Hackathon Web</h3>
+
+                    <p>
+                        Compétition de développement web moderne.
+                    </p>
+
+                    <div class="info">
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Casablanca
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-calendar"></i>
+                            20 Mai 2026
+                        </span>
+                    </div>
+
+                    <button>S'inscrire</button>
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="content">
+                    <h3>Atelier Design</h3>
+
+                    <p>
+                        Atelier UI/UX moderne avec pratiques réelles.
+                    </p>
+
+                    <div class="info">
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Rabat
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-calendar"></i>
+                            28 Mai 2026
+                        </span>
+                    </div>
+
+                    <button>S'inscrire</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FORM -->
+
+    <section class="form-section">
+
+        <form>
+
+            <h2>Inscription</h2>
+
+            <input type="text" placeholder="Nom complet" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <input type="tel" placeholder="Téléphone" required>
+
+            <select>
+                <option>Choisir un événement</option>
+                <option>Conférence IA</option>
+                <option>Hackathon Web</option>
+                <option>Atelier Design</option>
+            </select>
+
+            <button type="submit">
+                Confirmer
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <h2>Evently</h2>
+
+        <p>
+            Projet Base de Données - ESISA
+        </p>
+
+        <div class="socials">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
